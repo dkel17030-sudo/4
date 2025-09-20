@@ -1,0 +1,17 @@
+import random
+
+def generate_username():
+    adjectives = ["Fast", "Smart", "Cool", "Happy", "Crazy", "Silent", "Lucky", "Epic", "Shadow", "Magic"]
+    nouns = ["Tiger", "Eagle", "Dragon", "Wolf", "Phoenix", "Ninja", "Samurai", "Knight", "Wizard", "Hunter"]
+
+    # 随机组合
+    adj = random.choice(adjectives)
+    noun = random.choice(nouns)
+    number = str(random.randint(10, 9999))
+
+    return adj + noun + number
+
+# 示例：生成 10 个随机用户名
+if __name__ == "__main__":
+    for _ in range(10):
+        print(generate_username())
